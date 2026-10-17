@@ -1,6 +1,7 @@
 # 📚 LectureVault
 
 **LectureVault** is an AI-powered study assistant that helps students organize YouTube lectures into structured revision notes. Users simply paste a YouTube lecture URL, and the application automatically extracts the transcript, analyzes it using Google's Gemini AI, and stores organized notes for future revision.
+🚀 Live Demo: https://lecturevault-gqgkqi6shx8ulypjinvahr.streamlit.app/
 
 ---
 
