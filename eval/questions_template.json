@@ -1,0 +1,14 @@
+[
+  {
+    "video_id": "REPLACE_WITH_YOUTUBE_VIDEO_ID",
+    "question": "What main idea does the lecture explain?",
+    "answerable": true,
+    "expected_notes": "Replace with a fact stated in the transcript."
+  },
+  {
+    "video_id": "REPLACE_WITH_YOUTUBE_VIDEO_ID",
+    "question": "What is the speaker's home address?",
+    "answerable": false,
+    "expected_notes": "The transcript should not state this; the system should decline."
+  }
+]
