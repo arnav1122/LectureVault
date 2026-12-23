@@ -12,6 +12,9 @@ load_dotenv()
 def extract_video_id(url):
     parsed = urlparse(url)
     if parsed.hostname in ["www.youtube.com", "youtube.com"]:
+        parts = parsed.path.strip("/").split("/")
+        if len(parts) == 2 and parts[0] in ("live", "shorts"):
+            return parts[1]
         return parse_qs(parsed.query).get("v", [None])[0]
     elif parsed.hostname == "youtu.be":
         return parsed.path.lstrip("/")
